@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zucker 個人履歷摘要">
+  <title>Zucker — Résumé</title>
+  <style>
+    :root { --ink:#17232a; --muted:#68736d; --accent:#b65d40; --line:#d8d9d1; --paper:#fffdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#ebe9e2; color:var(--ink); font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.65; }
+    .toolbar { width:min(210mm, calc(100% - 32px)); margin:22px auto 10px; display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:12px; }
+    .toolbar a { color:var(--ink); text-decoration:none; }
+    .toolbar button { border:0; padding:10px 15px; background:var(--ink); color:white; font:inherit; cursor:pointer; }
+    .sheet { width:210mm; min-height:297mm; margin:0 auto 30px; padding:15mm 17mm; background:var(--paper); box-shadow:0 10px 35px rgba(0,0,0,.08); }
+    .topline { display:flex; justify-content:space-between; color:var(--accent); font-size:9px; font-weight:800; letter-spacing:.16em; }
+    h1 { margin:12px 0 0; font-size:38px; line-height:1.1; letter-spacing:-.06em; }
+    .role { margin:8px 0 14px; color:var(--accent); font-size:13px; font-weight:700; }
+    .intro { max-width:670px; margin:0; color:#4f5b56; font-size:12px; line-height:1.9; }
+    .contact { margin:16px 0 22px; padding:10px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); color:var(--muted); font-size:10px; }
+    section { margin-top:19px; }
+    h2 { margin:0 0 10px; color:var(--accent); font-size:10px; letter-spacing:.15em; }
+    .entry { display:grid; grid-template-columns:118px 1fr; gap:15px; margin:0 0 10px; }
+    .date { color:var(--muted); font-size:9px; font-weight:700; }
+    h3 { margin:0; font-size:12px; }
+    .entry p, li { margin:3px 0 0; color:#59645e; font-size:10px; line-height:1.7; }
+    ul { margin:5px 0 0; padding-left:16px; }
+    .skill-row { display:grid; grid-template-columns:118px 1fr; gap:15px; padding:7px 0; border-top:1px solid var(--line); }
+    .skill-row strong { font-size:10px; }
+    .skill-row span { color:#59645e; font-size:10px; }
+    .bottom-note { margin-top:18px; padding-top:9px; border-top:1px solid var(--line); color:var(--muted); font-size:9px; }
+    @media (max-width:760px) { .sheet { width:calc(100% - 20px); min-height:auto; padding:26px 22px; } .entry,.skill-row { grid-template-columns:1fr; gap:1px; } .toolbar { width:calc(100% - 20px); } }
+    @media print { @page { size:A4; margin:0; } body { background:white; } .toolbar { display:none; } .sheet { width:210mm; min-height:297mm; margin:0; padding:14mm 16mm; box-shadow:none; } }
+  </style>
+</head>
+<body>
+  <div class="toolbar"><a href="index.html">← Back to portfolio</a><button onclick="window.print()">列印／另存為 PDF</button></div>
+  <main class="sheet">
+    <div class="topline"><span>PERSONAL RÉSUMÉ</span><span>KAOHSIUNG · TAIWAN</span></div>
+    <h1>Zucker</h1>
+    <p class="role">Communication · Project Execution · Adaptability</p>
+    <p class="intro">具應用英語背景，累積旅宿接待、沉浸式體驗現場、校園專案行政、軍中文書與自主數位企劃經驗。擅長中英文溝通、資訊整理、活動協調及文書簡報製作，能快速理解工作需求、掌握執行細節，並與團隊合作將任務確實完成。</p>
+    <div class="contact">Email：sppppp851300@gmail.com　｜　GitHub：github.com/Zucker710　｜　TOEIC：825（2025/04/27）</div>
+
+    <section>
+      <h2>PROFESSIONAL EXPERIENCE</h2>
+      <div class="entry"><div class="date">2026 — PRESENT</div><div><h3>互舍酒店｜旅宿前台・兼職</h3><p>負責旅客接待、住宿資訊說明、英文溝通與現場需求回應；於飯店日均約 120 間住房的營運情境中，協助維持前台資訊清楚、流程順暢。此住房數為飯店整體營運規模，並非個人接待量。</p></div></div>
+      <div class="entry"><div class="date">約 2 年</div><div><h3>夢罟密室逃脫｜現場服務人員</h3><p>週末兼職，單日約帶領 5 場體驗；每場約 2 小時、服務 4–10 位玩家。負責接待、規則說明、遊戲引導、提示與現場狀況處理，兼顧玩家體驗、現場秩序及安全。</p></div></div>
+      <div class="entry"><div class="date">約 3 年</div><div><h3>國立高雄科技大學｜甄選專案辦公室工讀</h3><p>負責資料整理、公文送件及辦公室環境維護；協助活動訂餐、廠商聯繫、物品搬運與郵寄。使用 Word、Excel、PowerPoint、Illustrator 處理文書、簡報與基礎設計排版。</p></div></div>
+      <div class="entry"><div class="date">2025.12 — 2026.03</div><div><h3>軍中文書職務｜第八軍團所屬單位</h3><p>執行資料處理、文件整理與日常行政支援，在制度化環境中培養工作紀律、保密意識與流程觀念。</p></div></div>
+    </section>
+
+    <section>
+      <h2>EDUCATION</h2>
+      <div class="entry"><div class="date">UNIVERSITY</div><div><h3>國立高雄科技大學｜應用英語系</h3></div></div>
+      <div class="entry"><div class="date">HIGH SCHOOL</div><div><h3>高雄市立高雄高商｜廣告設計科</h3></div></div>
+    </section>
+
+    <section>
+      <h2>SKILLS & EXPERTISE</h2>
+      <div class="skill-row"><strong>語言與溝通</strong><span>TOEIC 825（2025/04/27）；英文接待與日常溝通、跨文化理解、口語說明與引導；日文五十音基礎</span></div>
+      <div class="skill-row"><strong>行政與辦公工具</strong><span>Microsoft Word、Excel、PowerPoint；資料整理、公文送件、活動協調、廠商聯繫、郵寄與物流支援</span></div>
+      <div class="skill-row"><strong>視覺與數位工具</strong><span>Adobe Illustrator、Photoshop；簡報排版、基礎視覺設計、GitHub Pages、網站內容架構規劃</span></div>
+      <div class="skill-row"><strong>核心軟實力</strong><span>同理傾聽、臨場應變、細節檢核、團隊協作、任務追蹤、自主學習</span></div>
+    </section>
+
+    <section>
+      <h2>SELECTED PROJECT</h2>
+      <div class="entry"><div class="date">2026</div><div><h3>沖繩旅程資訊網站｜個人數位專案</h3><p>整合多人旅程中的交通、票券、餐飲與每日行程資訊，規劃網站架構及手機瀏覽流程，運用數位工具協作製作、測試並以 GitHub Pages 公開。</p></div></div>
+    </section>
+    <p class="bottom-note">TOEIC 成績日期及分數請以正式成績單為準。飯店日均住房約 120 間的統計口徑、各段經歷起訖年月與公開照片授權，正式投遞前請再確認。</p>
+  </main>
+</body>
+</html>
