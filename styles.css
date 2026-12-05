@@ -367,3 +367,34 @@ html:lang(zh-Hant) em { font-style: normal; font-family: inherit; font-weight: i
 .contact-reminder { color: rgba(255,253,248,.92); font-size: 14px; }
 .footer-inner p, .back-top { color: #cfd7d1; font-size: 14px; }
 @media (max-width: 680px) { .strength-grid { grid-template-columns: 1fr; } .timeline-item { grid-template-columns: 1fr; gap: 4px; } .proof-item strong { font-size: 32px; } }
+
+/* ===== v3 motion: one hero moment, plus feedback that answers the visitor's actions ===== */
+:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes tag-swing {
+  0% { opacity: 0; transform: translateY(-26px) rotate(-7deg); }
+  35% { opacity: 1; transform: rotate(4.5deg); }
+  60% { transform: rotate(.2deg); }
+  80% { transform: rotate(calc(var(--tilt) + .6deg)); }
+  100% { transform: rotate(var(--tilt)); }
+}
+@keyframes lang-fade { from { opacity: .3; } to { opacity: 1; } }
+.hero-copy > * { animation: rise .8s cubic-bezier(.2, .7, .2, 1) backwards; }
+.hero-copy > :nth-child(2) { animation-delay: .12s; }
+.hero-copy > :nth-child(3) { animation-delay: .24s; }
+.guest-card { --tilt: 1.6deg; transform: rotate(var(--tilt)); transform-origin: 50% 22px; transition: transform .5s ease; animation: tag-swing 1.9s cubic-bezier(.3, .6, .3, 1) .3s backwards; }
+.guest-card:hover { transform: rotate(0deg); }
+main.lang-swap { animation: lang-fade .35s ease; }
+.js [data-reveal] { transition: opacity .7s ease, transform .7s ease, translate .3s ease, box-shadow .3s ease; }
+.project-card:hover { translate: 0 -4px; box-shadow: 0 22px 44px rgba(23, 35, 42, .12); }
+.strength-grid .strength-card:nth-child(even), .skill-groups .skill-group:nth-child(even) { transition-delay: .12s; }
+.button:active { transform: scale(.97); }
+.site-header { transition: box-shadow .3s ease; }
+.site-header.is-scrolled { box-shadow: 0 8px 24px rgba(23, 35, 42, .08); }
+.site-nav > a.is-active:not(.nav-contact) { color: var(--ink); }
+.site-nav > a.is-active:not(.nav-contact)::after { width: 100%; }
+@media (max-width: 680px) { .guest-card { --tilt: 1deg; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy > *, .guest-card, main.lang-swap { animation: none; }
+  .project-card:hover { translate: none; }
+}

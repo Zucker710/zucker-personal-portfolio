@@ -48,6 +48,8 @@
   const languageButton = document.querySelector('.language-toggle');
   const setLanguage = (nextLanguage) => {
     language = nextLanguage;
+    const main = document.getElementById('main');
+    if (main) { main.classList.remove('lang-swap'); void main.offsetWidth; main.classList.add('lang-swap'); }
     document.documentElement.lang = language === 'zh' ? 'zh-Hant' : 'en';
     document.querySelectorAll('[data-copy]').forEach((element) => {
       const copy = element.getAttribute(language === 'zh' ? 'data-zh' : 'data-en');
@@ -78,5 +80,23 @@
     revealItems.forEach((item) => observer.observe(item));
   } else {
     revealItems.forEach((item) => item.classList.add('is-visible'));
+  }
+  const header = document.querySelector('.site-header');
+  const onScroll = () => header && header.classList.toggle('is-scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const navLinks = [...document.querySelectorAll('.site-nav > a[href^="#"]')];
+  if ('IntersectionObserver' in window && navLinks.length) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) => link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id));
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    navLinks.forEach((link) => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) spy.observe(target);
+    });
   }
 })();
