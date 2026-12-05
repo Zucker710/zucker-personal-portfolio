@@ -302,3 +302,68 @@ button { font: inherit; }
   .hero h1 { font-size: clamp(42px, 12vw, 60px); }
   .guest-card { max-width: 340px; margin-inline: auto; transform: rotate(1deg); }
 }
+
+/* ===== v2: desktop-first type system, readable contrast, welcome-desk warmth ===== */
+:root { --muted: #5a6562; --accent-dark: #a24a30; --text-soft: #46524f; --label: #5a6562; }
+body { font-size: 17px; line-height: 1.85; }
+/* CJK glyphs must not be tightened or faux-italicised, or they overlap and distort. */
+.hero h1, .section-heading h2, .contact-inner h2, .project-info h3, .strength-card h3, .proof-item strong { letter-spacing: 0; }
+.hero h1 em, .section-heading h2 em, .contact-inner h2 em { letter-spacing: 0; }
+html:lang(zh-Hant) em { font-style: normal; font-family: inherit; font-weight: inherit; }
+.hire-statement p, .proof-note { font-family: var(--sans); font-weight: 500; }
+@media (min-width: 1000px) { .hero h1 { font-size: clamp(60px, 5.6vw, 88px); } }
+/* Header and buttons */
+.site-header { min-height: 84px; }
+.brand-name { font-size: 14px; } .brand-name small { font-size: 12px; }
+.site-nav > a { color: #3c4947; font-size: 15px; }
+.site-nav .nav-contact { padding: 11px 18px; }
+.language-toggle { padding: 8px 11px; font-size: 13px; }
+.button { min-height: 54px; padding: 0 26px; font-size: 15px; }
+.button-primary { background: var(--accent-dark); }
+.button-primary:hover { background: #873b25; }
+.eyebrow, .section-kicker { font-size: 14px; letter-spacing: .1em; color: var(--accent-dark); }
+.strengths-section .section-kicker { color: #e3a58b; }
+.section-heading h2 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.3; font-weight: 700; }
+/* Proof strip and about */
+.proof-item strong { font-size: 40px; } .proof-item strong small { font-size: 12px; }
+.proof-item > span { font-size: 15px; color: #d6dcd4; } .proof-note { font-size: 18px; }
+.about-lead { font-size: clamp(20px, 1.9vw, 24px); }
+.about-content > p:not(.about-lead) { max-width: 700px; color: var(--text-soft); font-size: 17px; }
+.values-row span { font-size: 13px; color: var(--accent-dark); } .values-row strong { font-size: 16px; }
+/* Experience cards */
+.heading-aside { max-width: 400px; color: var(--text-soft); font-size: 16px; }
+.project-card { overflow: hidden; border-radius: 16px; box-shadow: 0 14px 34px rgba(23,35,42,.07); }
+.project-info { padding: clamp(32px, 4vw, 56px); }
+.project-meta { font-size: 13px; letter-spacing: .06em; color: var(--accent-dark); }
+.project-meta span:last-child, .case-details span, .project-result > span { color: var(--label); font-size: 12.5px; }
+.project-info h3 { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.45; }
+.project-description { color: var(--text-soft); font-size: 16px; }
+.case-details > div { padding: 16px 18px; border-radius: 10px; }
+.case-details p { color: var(--text-soft); font-size: 14.5px; line-height: 1.8; }
+.project-result p { font-size: 15.5px; }
+.project-tags span { padding: 6px 11px; border-radius: 99px; color: var(--text-soft); font-size: 12.5px; letter-spacing: .03em; }
+.text-link { font-size: 15px; }
+.visual-label, .visual-index { color: #3f4b49; font-size: 12px; } .project-number { font-size: 14px; }
+.metrics-note { color: var(--label); font-size: 14px; }
+/* Strengths: two columns so each card has room for readable text */
+.strength-grid { grid-template-columns: repeat(2, 1fr); }
+.strength-card { min-height: 0; padding: 34px 32px; }
+.strength-no { color: #b4c0b9; font-size: 13px; } .strength-icon { width: 46px; height: 46px; font-size: 21px; }
+.strength-card h3 { margin-top: 20px; font-size: 21px; } .strength-card p { color: #d3dbd5; font-size: 16px; line-height: 1.85; }
+.hire-statement p { font-size: clamp(19px, 1.9vw, 24px); } .hire-statement span { color: #c3cec7; font-size: 12px; }
+/* Skills and timeline */
+.skills-intro { color: var(--text-soft); font-size: 16px; max-width: 360px; }
+.skill-group h3 { font-size: 21px; } .skill-group-head > span { font-size: 13px; color: var(--accent-dark); }
+.skill-pills span { padding: 7px 13px; border-color: rgba(23,35,42,.3); color: #34403d; font-size: 14px; }
+.skill-group p { color: var(--text-soft); font-size: 15px; }
+.timeline-item { grid-template-columns: 170px 1fr; padding: 26px 0; }
+.timeline-date { color: var(--accent-dark); font-size: 13px; }
+.timeline-item h3 { font-size: 18px; } .timeline-item p { color: var(--text-soft); font-size: 15px; }
+/* Contact and footer: darker terracotta so white text passes contrast */
+.contact-section { background: var(--accent-dark); }
+.contact-inner .section-kicker { color: rgba(255,253,248,.92); }
+.contact-inner h2 em { color: #ffe6d8; }
+.contact-copy { color: #fffdf8; font-size: 17px; max-width: 600px; }
+.contact-reminder { color: rgba(255,253,248,.92); font-size: 14px; }
+.footer-inner p, .back-top { color: #cfd7d1; font-size: 14px; }
+@media (max-width: 680px) { .strength-grid { grid-template-columns: 1fr; } .timeline-item { grid-template-columns: 1fr; gap: 4px; } .proof-item strong { font-size: 32px; } }
