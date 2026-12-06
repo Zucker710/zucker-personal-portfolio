@@ -434,3 +434,14 @@ main.lang-swap { animation: lang-fade .35s ease; }
 @media (max-width: 900px) { .strength-card { grid-template-columns: 40px 52px 1fr; } .strength-card p { grid-column: 1 / -1; margin-top: 14px; } }
 @media (max-width: 680px) { .strength-card { display: block; } .strength-card .strength-icon { margin: 14px 0; } .strength-card h3 { margin-bottom: 8px; } .timeline { padding-left: 26px; } .timeline-item::before { left: -33px; } }
 @media (prefers-reduced-motion: reduce) { .more[open] .more-body { animation: none; } }
+
+/* ===== v6: calmer labels, skills as a 2x2 card grid ===== */
+.eyebrow, .section-kicker { font-size: 15px; letter-spacing: .06em; }
+.skills-layout { grid-template-columns: 1fr; gap: 44px; }
+.skills-intro { max-width: 520px; }
+.skill-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; border-top: 0; }
+.skill-group { padding: 28px 30px; border: 0; border-radius: 14px; background: var(--white); box-shadow: 0 10px 28px rgba(23, 35, 42, .06); }
+.skill-pills { margin: 18px 0 14px 0; }
+.skill-group p { margin-left: 0; }
+@media (max-width: 800px) { .skill-groups { grid-template-columns: 1fr; } }
+.hero h1 em, .section-heading h2 em { color: var(--accent-dark); }
