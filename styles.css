@@ -445,3 +445,4 @@ main.lang-swap { animation: lang-fade .35s ease; }
 .skill-group p { margin-left: 0; }
 @media (max-width: 800px) { .skill-groups { grid-template-columns: 1fr; } }
 .hero h1 em, .section-heading h2 em { color: var(--accent-dark); }
+.guest-card .portrait-image { height: auto; }
