@@ -446,3 +446,13 @@ main.lang-swap { animation: lang-fade .35s ease; }
 @media (max-width: 800px) { .skill-groups { grid-template-columns: 1fr; } }
 .hero h1 em, .section-heading h2 em { color: var(--accent-dark); }
 .guest-card .portrait-image { height: auto; }
+
+/* ===== P0: scan-first hierarchy ===== */
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.section-heading h2 em { display: inline; }
+.hero-role { margin: 18px 0 0; color: var(--text-soft); font-size: 18px; font-weight: 500; }
+.project-meta { justify-content: flex-start; }
+.project-info h3 { margin: 10px 0 6px; font-size: clamp(24px, 2.4vw, 32px); }
+.project-tagline { margin: 0 0 14px; color: var(--accent-dark); font-size: 17px; font-weight: 500; line-height: 1.6; }
+@media (max-width: 900px) { .site-nav { gap: 16px; } .site-nav > a { font-size: 14px; } }
