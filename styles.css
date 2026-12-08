@@ -482,3 +482,20 @@ p { text-wrap: pretty; }
 .closing-note { max-width: 560px; margin: 26px auto 0; padding: 22px 28px 18px; background: var(--white); border-left: 3px solid var(--accent); border-radius: 4px 14px 14px 4px; box-shadow: 0 14px 34px rgba(0, 0, 0, .18); text-align: left; }
 .closing-note .contact-copy { max-width: none; margin: 0; color: var(--text-soft); font-size: 16px; line-height: 2; }
 .closing-note .note-sign { margin: 10px 0 0; color: var(--accent-dark); font-family: var(--serif); font-size: 22px; font-style: italic; }
+
+/* ===== P2: shorter rhythm, less repetition, clearer chip hierarchy ===== */
+.section { padding-block: clamp(64px, 8vw, 104px); }
+.work-heading { margin-bottom: 44px; }
+.strength-grid { margin-top: 40px; }
+.hire-statement { margin-top: 44px; }
+/* Timeline is the at-a-glance view: the job descriptions already live in the cards above */
+.timeline-item:not(.education-item) p { display: none; }
+.timeline-item { padding: 18px 0; }
+.timeline-item::before { top: 25px; }
+.skill-pills span.key { background: var(--ink); border-color: var(--ink); color: var(--white); font-weight: 700; }
+@media (max-width: 680px) {
+  .section { padding-block: 56px; }
+  /* Phones: the abstract illustrations become a slim colour band until real photos arrive */
+  .project-visual { min-height: 64px; }
+  .project-visual > [class$="-art"] { display: none; }
+}
