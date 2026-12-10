@@ -13,9 +13,10 @@ Act as a senior front-end developer, editorial web designer, accessibility revie
 - Never invent employment dates, performance statistics, job titles, certifications, company names, or language proficiency.
 - If the brief flags an ambiguity, keep the cautious wording or ask Zucker to confirm before publishing.
 - The approximately 120 rooms/day figure is the hotel's overall operating scale, not Zucker's individual guest count or check-in count.
-- TOEIC is 825, tested on 2025-04-27. Do not expose certificate ID, candidate number, QR code, or barcode.
+- TOEIC is 835 (Listening 450, Reading 385), tested on 2025-04-27, verified on the official score certificate. Do not expose certificate ID, candidate number, QR code, or barcode.
 - Japanese level is kana basics only.
-- Do not expose military internal information or confidential office documents.
+- Do not expose military internal information or confidential office documents. The military unit name is NOT public.
+- Phone and LINE are NOT public. Instagram (https://www.instagram.com/jia_shen0710/) and the application email may be public. Birth: show the year 2003 only.
 - Do not add a phone number or LinkedIn URL unless supplied by Zucker.
 - The graduation group photo contains other people; remind Zucker to confirm consent before public deployment.
 

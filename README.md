@@ -38,13 +38,9 @@ See `MIGRATION_GUIDE_CLAUDE.md` for Claude Projects, Claude Code, GitHub integra
 
 ## Before public launch
 
-- Confirm that 「飯店日均約 120 間住房」 means occupied rooms per day, not guest count or number of check-ins.
-- Confirm whether 「六日兼職」 means Saturday and Sunday shifts.
-- Confirm exact employment date ranges and whether employer names may be shown publicly.
-- Confirm permission to publish the graduation group photo or crop/blur other people.
-- Confirm TOEIC 825 and its 2025-04-27 test date against the score report.
-- The public email address is `sppppp851300@gmail.com`; replace it with a dedicated job-search email if preferred.
-- Do not publish TOEIC candidate IDs, QR codes, passport/ID details, confidential work documents, or credentials.
+- Keep the graduation group photo out of the public repository unless everyone shown has agreed.
+- Do not publish TOEIC candidate IDs, QR codes, passport/ID details, the full birth date, phone/LINE, the military unit name, confidential work documents, or credentials.
+- Facts are tracked in `PROJECT_BRIEF.md`; update it first when information changes.
 
 ## Brand and design
 
